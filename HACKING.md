@@ -22,6 +22,11 @@ On Fedora:
     sudo yum install git automake libconfuse-devel vte3-devel gtk3-devel \
       glib-devel gettext-devel
 
+On openSUSE:
+
+    sudo zypper install git automake autoconf gettext-tools \
+      libconfuse-devel gtk3-devel pcre2-devel vte-devel pkg-config
+
 The dependencies section above is complete but the sample command may not be
 complete, depending on your system you may need to install additional packages.
 Please carefully read the output of the `autogen.sh` (see below) for more
